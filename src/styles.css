@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist Variable", system-ui, sans-serif;
+  --font-display: "Sora Variable", "Geist Variable", system-ui, sans-serif;
+  --color-ground: #050505;
+  --color-panel: #0b0716;
+  --color-line: #a78bff33;
+  --color-soft: #d9d2f0;
+  --color-muted: #a79fc4;
+  --color-accent: #9a8cff;
+  --color-gain: #3dd598;
+  --color-loss: #ff6e61;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--color-ground);
+  background-image:
+    radial-gradient(ellipse 60% 40rem at 0% 12rem, rgb(110 45 190 / 0.2), transparent),
+    radial-gradient(ellipse 60% 44rem at 100% 60rem, rgb(80 50 200 / 0.2), transparent);
+  background-repeat: no-repeat;
+  color: #fff;
+  overflow-x: clip;
+}
+
+:focus-visible {
+  outline: 2px solid #c9b0ff;
+  outline-offset: 2px;
+}
+
+button,
+summary,
+select {
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
