@@ -2,7 +2,7 @@
 
 **A dashboard that tells a trading coach which student to speak to first, and what to ask them.**
 
-[Live demo](https://zulfiqarahmed27.github.io/trader-performance-dashboard/) · [How it works, in plain English](docs/HOW-IT-WORKS.md) · [Product page](https://www.hypernovaglobal.com/trader-dashboards)
+[Live demo](https://zulfiqarahmed27.github.io/trader-performance-dashboard/) · [How it works](docs/HOW-IT-WORKS.md) · [Product page](https://www.hypernovaglobal.com/trader-dashboards)
 
 ![Coach view: a headline naming the trader to speak to first, four group figures and the list of traders with flags](docs/images/coach-view.png)
 

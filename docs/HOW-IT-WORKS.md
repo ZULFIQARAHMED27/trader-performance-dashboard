@@ -1,4 +1,4 @@
-# How it works, in plain English
+# How it works
 
 No trading or coding knowledge needed.
 
